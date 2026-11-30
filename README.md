@@ -23,20 +23,7 @@ Y25 | 2026–2027 | Trimester 4 | Section 4 | Team 5
 
 ---
 
-## 📑 Table of Contents
 
-- [Project Overview](#-project-overview)
-- [Core Objectives](#-core-objectives)
-- [Key Features](#-key-features)
-- [Technology Stack](#-technology-stack)
-- [System Architecture](#-system-architecture)
-- [System Modules](#-system-modules)
-- [Object-Oriented Programming](#-object-oriented-programming)
-- [Team Members](#-team-members)
-- [Academic Information](#-academic-information)
-- [Project Outcome](#-project-outcome)
-
----
 
 ## 📌 Project Overview
 
